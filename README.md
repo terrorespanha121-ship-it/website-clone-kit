@@ -1,6 +1,14 @@
 # Website Clone Kit
 
-consigo te enviar um link do site do meu amigo, ue ele deixou copiar tudo e tu clonas o site, e depois consigo baixar o que vais criar em zip pra mandar esse zip pra outra conta lovable?
+Clone of the Astuas Cartas falam funnel.
+
+## Routes
+
+- `/` — O Código da Prosperidade sales page
+- `/tiragem` — Consulta com a Sensitiva (video quiz + 3-card picker)
+- `/consulta` — A Tua Leitura · A Sensitiva (WhatsApp-style chat, offer, checkout CTA)
+
+Quiz answers are stored in `sessionStorage`/`localStorage` (`q1`…`q5`) and reused on `/consulta`. Query parameters are preserved across the funnel.
 
 This project was built with [Lovable](https://lovable.dev).
 

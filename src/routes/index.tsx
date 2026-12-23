@@ -1,23 +1,26 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
   component: Index,
+  head: () => ({
+    meta: [
+      { title: "O Código da Prosperidade · Programa áudio guiado em 8 dias" },
+      {
+        name: "description",
+        content:
+          "O Código da Prosperidade: um ritual áudio guiado pela Sensitiva, cinco minutos por dia durante oito dias, com quatro guias. 37 €, pagamento único, reembolso em 30 dias.",
+      },
+    ],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main>
+      <h1>O Código da Prosperidade</h1>
+      <p>
+        <a href="/tiragem">Consulta com a Sensitiva</a>
+      </p>
+    </main>
   );
 }
