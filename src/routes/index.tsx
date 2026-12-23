@@ -1,23 +1,26 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
   component: Index,
+  head: () => ({
+    meta: [
+      { title: "The Prosperity Code · 8-day guided audio program" },
+      {
+        name: "description",
+        content:
+          "The Prosperity Code: a guided audio ritual with The Intuitive, five minutes a day for eight days, plus four guides. $37, one-time payment, 30-day refund.",
+      },
+    ],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main>
+      <h1>The Prosperity Code</h1>
+      <p>
+        <a href="/tiragem">A Reading with The Intuitive</a>
+      </p>
+    </main>
   );
 }

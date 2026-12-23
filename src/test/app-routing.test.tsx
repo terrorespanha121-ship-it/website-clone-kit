@@ -14,4 +14,11 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it("matches the funnel routes /tiragem and /consulta", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    expect(router.matchRoutes("/tiragem").at(-1)?.routeId).toBe("/tiragem");
+    expect(router.matchRoutes("/consulta").at(-1)?.routeId).toBe("/consulta");
+  });
 });
