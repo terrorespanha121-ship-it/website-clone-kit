@@ -26,7 +26,7 @@
 .wa-id { flex: 1; min-width: 0; }
 .wa-name { font-size: 18px; font-weight: 600; line-height: 1.2; }
 .wa-status { font-size: 13.5px; color: #06cf9c; min-height: 16px; }
-.wa-status:empty::after { content: "en línea"; }
+.wa-status:empty::after { content: "online"; }
 .wa-icons { font-size: 18px; letter-spacing: 6px; color: #aebac1; }
 
 

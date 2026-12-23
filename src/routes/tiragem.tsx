@@ -4,8 +4,8 @@ export const Route = createFileRoute("/tiragem")({
   component: TiragemFallback,
   head: () => ({
     meta: [
-      { title: "Consulta com a Sensitiva" },
-      { name: "description", content: "Descobre o que as cartas revelam sobre a tua vida." },
+      { title: "A Reading with The Intuitive" },
+      { name: "description", content: "Discover what the cards reveal about your life." },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),
@@ -14,8 +14,8 @@ export const Route = createFileRoute("/tiragem")({
 function TiragemFallback() {
   return (
     <main>
-      <h1>Consulta com a Sensitiva</h1>
-      <p>Ativa o JavaScript para fazeres a tua leitura.</p>
+      <h1>A Reading with The Intuitive</h1>
+      <p>Turn on JavaScript to get your reading.</p>
     </main>
   );
 }

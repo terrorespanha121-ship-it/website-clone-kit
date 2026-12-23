@@ -81,16 +81,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "O Código da Prosperidade" },
+      { title: "The Prosperity Code" },
       {
         name: "description",
-        content: "O Código da Prosperidade · Programa áudio guiado em 8 dias",
+        content: "The Prosperity Code · 8-day guided audio program",
       },
-      { name: "author", content: "A Sensitiva" },
-      { property: "og:title", content: "O Código da Prosperidade" },
+      { name: "author", content: "The Intuitive" },
+      { property: "og:title", content: "The Prosperity Code" },
       {
         property: "og:description",
-        content: "O Código da Prosperidade · Programa áudio guiado em 8 dias",
+        content: "The Prosperity Code · 8-day guided audio program",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

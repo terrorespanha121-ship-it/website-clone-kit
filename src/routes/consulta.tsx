@@ -4,8 +4,8 @@ export const Route = createFileRoute("/consulta")({
   component: ConsultaFallback,
   head: () => ({
     meta: [
-      { title: "A Tua Leitura · A Sensitiva" },
-      { name: "description", content: "A tua leitura personalizada com A Sensitiva." },
+      { title: "Your Reading · The Intuitive" },
+      { name: "description", content: "Your personalized reading with The Intuitive." },
     ],
   }),
 });
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/consulta")({
 function ConsultaFallback() {
   return (
     <main>
-      <h1>A Tua Leitura · A Sensitiva</h1>
+      <h1>Your Reading · The Intuitive</h1>
     </main>
   );
 }

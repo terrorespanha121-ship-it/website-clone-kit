@@ -4,11 +4,11 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "O Código da Prosperidade · Programa áudio guiado em 8 dias" },
+      { title: "The Prosperity Code · 8-day guided audio program" },
       {
         name: "description",
         content:
-          "O Código da Prosperidade: um ritual áudio guiado pela Sensitiva, cinco minutos por dia durante oito dias, com quatro guias. 37 €, pagamento único, reembolso em 30 dias.",
+          "The Prosperity Code: a guided audio ritual with The Intuitive, five minutes a day for eight days, plus four guides. $37, one-time payment, 30-day refund.",
       },
     ],
   }),
@@ -17,9 +17,9 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <main>
-      <h1>O Código da Prosperidade</h1>
+      <h1>The Prosperity Code</h1>
       <p>
-        <a href="/tiragem">Consulta com a Sensitiva</a>
+        <a href="/tiragem">A Reading with The Intuitive</a>
       </p>
     </main>
   );
